@@ -1,0 +1,37 @@
+==================================================
+        WIRTUALNY ŚWIAT - LEGENDA GRY
+==================================================
+
+1. STEROWANIE
+--------------------------------------------------
+[Strzałki] (Góra / Dół / Lewo / Prawo)
+-> Określają kierunek ruchu Człowieka i AUTOMATYCZNIE wykonują turę.
+
+[T]
+-> Aktywuje umiejętność specjalną (Tarcza Alzura).
+
+[Prawy / Lewy Przycisk Myszki] na planszy
+-> Otwiera kreator pozwalający dodać nowy organizm na klikniętym (pustym) polu.
+
+[Przycisk: Następna Tura]
+-> Pozwala przewijać czas, gdy stoisz w miejscu (lub gdy Człowiek zginie).
+
+
+2. KOLORY ORGANIZMÓW (FAUNA)
+--------------------------------------------------
+NIEBIESKI      - Człowiek (Gracz)
+CIEMNOSZARY    - Wilk (Wysoka siła)
+JASNOSZARY     - Owca (Podstawowa ofiara)
+POMARAŃCZOWY   - Lis (Spryciarz, unika silniejszych)
+CIEMNOZIELONY  - Żółw (Rzadko się rusza, odbija słabe ataki)
+BRĄZOWY        - Antylopa (Szybka, potrafi uciec z walki)
+CYJAN (Jasnoniebieski) - Cyber-owca (Odporna na Barszcz, szuka go i niszczy)
+
+
+3. KOLORY ORGANIZMÓW (FLORA)
+--------------------------------------------------
+JASNOZIELONY   - Trawa (Standardowa roślina)
+ŻÓŁTY          - Mlecz (Rozsiewa się 3 razy w turze)
+CZERWONY       - Guarana (Zwiększa siłę zwierzęcia, które ją zje o +3)
+FIOLETOWY      - Wilcze Jagody (Zabija zwierzę, które ją zje)
+MAGENTA (Różowy) - Barszcz Sosnowskiego (Zabija wszystko w sąsiedztwie z wyjątkiem Cyber-owcy)

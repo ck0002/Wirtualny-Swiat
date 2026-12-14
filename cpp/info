@@ -1,0 +1,46 @@
+================================================================================
+LEGENDA SYMBOLI - WIRTUALNY ŚWIAT (PROJEKT C++)
+================================================================================
+
+--- GRACZ ---
+[C] CZŁOWIEK: Sterowany strzałkami.
+    Statystyki: Siła 5, Inicjatywa 4.
+    Zdolność: Tarcza Alzura (5 tur trwania, 5 tur odpoczynku). Odbija ataki.
+
+--- ZWIERZĘTA ---
+[W] WILK: Najsilniejszy drapieżnik.
+    Statystyki: Siła 9, Inicjatywa 5.
+[O] OWCA: Podstawowe zwierzę roślinożerne.
+    Statystyki: Siła 4, Inicjatywa 4.
+[L] LIS: Sprytny padlinożerca.
+    Statystyki: Siła 3, Inicjatywa 7.
+    Zasada: Nigdy nie wchodzi na pola z silniejszymi organizmami.
+[Z] ŻÓŁW: Powolny, ale wytrzymały.
+    Statystyki: Siła 2, Inicjatywa 1.
+    Zasada: 75% szans na brak ruchu. Odbija ataki zwierząt o sile < 5.l
+[A] ANTYLOPA: Szybka i zwinna.
+    Statystyki: Siła 4, Inicjatywa 4.
+    Zasada: Zasięg ruchu 2 pola. 50% szans na ucieczkę przed walką.
+
+--- ROŚLINY --- (Inicjatywa wszystkich roślin: 0)
+[T] TRAWA: Zwykła, jadalna roślina.
+    Statystyki: Siła 0.
+[M] MLECZ: Szybko rozprzestrzeniający się chwast.
+    Statystyki: Siła 0.
+    Zasada: 3 próby rozsiania nasion w jednej turze.
+[G] GUARANA: Roślina wzmacniająca.
+    Statystyki: Siła 0.
+    Zasada: Zwierzę, które ją zje, na stałe zyskuje +3 do siły.
+[J] WILCZE JAGODY: Śmiertelnie trująca.
+    Statystyki: Siła 99.
+    Zasada: Zabija każde zwierzę, które ją zje.
+[B] BARSZCZ SOSNOWSKIEGO: Najniebezpieczniejsza roślina.
+    Statystyki: Siła 10.
+    Zasada: Zabija wszystkie zwierzęta w sąsiedztwie. Śmiertelny przy zjedzeniu.
+
+================================================================================
+ZASADY OGÓLNE:
+- Kolejność ruchu: Najpierw najwyższa inicjatywa, potem najstarszy wiek.
+- Kolizja: Silniejszy wygrywa. Przy równej sile wygrywa atakujący.
+- Rozmnażanie: Dwa zwierzęta tego samego gatunku tworzą nowe na wolnym polu obok.
+================================================================================

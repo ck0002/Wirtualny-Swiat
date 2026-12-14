@@ -1,0 +1,11 @@
+# C++ (CLion / CMake)
+cmake-build-*/
+.idea/
+
+# Java (IntelliJ)
+out/
+*.class
+
+# Python
+__pycache__/
+.venv/
